@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  color: #222;
+}
+header {
+  padding: 16px;
+}
+h1 {
+  margin: 0;
+}
+h2 {
+  margin: 16px 0;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  padding: 16px;
+}
+
+.plant-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.plant-card {
+  border: 1px solid #ddd;
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+  place-items: center;
+}
+.plant-image {
+  font-size: 48px;
+}
+.plant-name {
+  font-weight: 600;
+}
+
+button {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.cart-list {
+  display: grid;
+  gap: 8px;
+}
+.cart-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+.cart-controls {
+  display: inline-grid;
+  grid-auto-flow: column;
+  gap: 8px;
+  align-items: center;
+}
+.qty {
+  min-width: 24px;
+  text-align: center;
+}
+.muted {
+  color: #666;
+}
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
